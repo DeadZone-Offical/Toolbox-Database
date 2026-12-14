@@ -1,15 +1,11 @@
 {
+  "name": "Pixel 11 (cubs)",
   "MANUFACTURER": "Google",
-  "MODEL": "Pixel 6a",
-  "FINGERPRINT": "google/bluejay_beta/bluejay:CANARY/ZP11.261016.008/16754936:user/release-keys",
   "BRAND": "google",
-  "PRODUCT": "bluejay_beta",
-  "DEVICE": "bluejay",
-  "RELEASE": "CANARY",
-  "ID": "ZP11.261016.008",
-  "INCREMENTAL": "16754936",
-  "TYPE": "user",
-  "TAGS": "release-keys",
+  "MODEL": "Pixel 11",
+  "DEVICE": "cubs",
+  "PRODUCT": "cubs_beta",
+  "FINGERPRINT": "google/cubs_beta/cubs:17/DP11.261109.008.A1/17161117:user/release-keys",
   "SECURITY_PATCH": "2026-11-05",
-  "DEVICE_INITIAL_SDK_INT": "32"
+  "DEVICE_INITIAL_SDK_INT": "37"
 }
